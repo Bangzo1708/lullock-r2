@@ -1,0 +1,54 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #1a2140;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#game {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  cursor: grab;
+}
+
+#game.dragging { cursor: grabbing; }
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+#soundToggle, #againButton {
+  position: fixed;
+  z-index: 2;
+  border: 1px solid rgba(240, 230, 210, 0.45);
+  background: rgba(20, 26, 54, 0.35);
+  color: #f0e6d2;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+#soundToggle { right: 18px; bottom: 16px; }
+#againButton {
+  left: 50%;
+  bottom: 14%;
+  transform: translateX(-50%);
+  font-size: 16px;
+  padding: 10px 22px;
+}
+
+#soundToggle:hover, #againButton:hover { background: rgba(60, 70, 120, 0.55); }
